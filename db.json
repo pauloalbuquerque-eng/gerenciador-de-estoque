@@ -1,0 +1,54 @@
+{
+  "produtos": [
+    {
+      "id": "1",
+      "nome": "Shampoo Anticaspa 400ml",
+      "descricao": "Shampoo anticaspa para uso diário, indicado para todos os tipos de cabelo.",
+      "categoria": "Cabelos",
+      "preco": 24.9,
+      "quantidade": 18,
+      "sku": "SHA-001",
+      "dataCadastro": "2026-12-01"
+    },
+    {
+      "id": "2",
+      "nome": "Protetor Solar FPS 50",
+      "descricao": "Protetor solar facial e corporal com alta proteção UVA e UVB, 200ml.",
+      "categoria": "Pele",
+      "preco": 59.9,
+      "quantidade": 3,
+      "sku": "PRO-002",
+      "dataCadastro": "2026-12-01"
+    },
+    {
+      "id": "3",
+      "nome": "Creme Dental 90g",
+      "descricao": "Creme dental com flúor para proteção contra cáries.",
+      "categoria": "Higiene Bucal",
+      "preco": 6.5,
+      "quantidade": 40,
+      "sku": "CRE-003",
+      "dataCadastro": "2026-12-03"
+    },
+    {
+      "id": "4",
+      "nome": "Fralda Infantil Tamanho M",
+      "descricao": "Pacote de fraldas descartáveis tamanho M com 34 unidades.",
+      "categoria": "Bebê",
+      "preco": 49.9,
+      "quantidade": 0,
+      "sku": "FRA-004",
+      "dataCadastro": "2026-12-05"
+    },
+    {
+      "id": "5",
+      "nome": "Sabonete Líquido 250ml",
+      "descricao": "Sabonete líquido hidratante para as mãos com refil.",
+      "categoria": "Higiene Pessoal",
+      "preco": 12.9,
+      "quantidade": 22,
+      "sku": "SAB-005",
+      "dataCadastro": "2026-12-08"
+    }
+  ]
+}
